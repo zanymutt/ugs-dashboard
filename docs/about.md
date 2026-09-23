@@ -9,7 +9,7 @@ Universal G-Code Sender is the work of its author and contributors, and this pro
 - [This fork on GitHub](https://github.com/zanymutt/Universal-G-Code-Sender)
 - [Latest nightly build](https://github.com/zanymutt/Universal-G-Code-Sender/releases/tag/nightly)
 - [Live demo](https://zanymutt.github.io/Universal-G-Code-Sender/)
-- [Report a problem or share feedback](https://github.com/zanymutt/ugs-dashboard/issues)
+- [Report a problem or share feedback](https://github.com/zanymutt/Universal-G-Code-Sender/issues)
 - [Upstream Universal G-Code Sender](https://github.com/winder/Universal-G-Code-Sender) and its [documentation](https://winder.github.io/ugs_website/)
 
 ## Licence

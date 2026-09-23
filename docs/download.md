@@ -18,7 +18,7 @@ Pick the file for your system from the **Assets** list:
 | macOS | `.dmg` (choose `aarch64` for Apple Silicon, `x64` for Intel) |
 | Linux | `.deb`, `.rpm` or `.tar.gz` (choose `x64` or `aarch64`) |
 
-The installers are built automatically and are not each tested by hand. If one type gives you trouble, try another, such as the portable `.zip`, and please [report it](https://github.com/zanymutt/ugs-dashboard/issues) so it can be fixed.
+The installers are built automatically and are not each tested by hand. If one type gives you trouble, try another, such as the portable `.zip`, and please [report it](https://github.com/zanymutt/Universal-G-Code-Sender/issues) so it can be fixed.
 
 ## Try it without installing
 
