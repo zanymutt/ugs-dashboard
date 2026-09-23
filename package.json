@@ -1,0 +1,15 @@
+{
+  "name": "ugs-dashboard-site",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Documentation site for UGS Dashboard, a touch-friendly web control screen for Universal G-Code Sender",
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
