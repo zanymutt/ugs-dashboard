@@ -12,9 +12,9 @@ Universal G-Code Sender is the work of its author and contributors, and this pro
 - [Report a problem or share feedback](https://github.com/zanymutt/Universal-G-Code-Sender/issues)
 - [Upstream Universal G-Code Sender](https://github.com/winder/Universal-G-Code-Sender) and its [documentation](https://winder.github.io/ugs_website/)
 
-## Licence
+## License
 
-Released under the GNU General Public License v3, the same licence as upstream.
+Released under the GNU General Public License v3, the same license as upstream.
 
 ## Safety
 

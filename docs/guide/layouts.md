@@ -31,12 +31,12 @@ Both dialogs have a **Backup & restore** section at the bottom.
 **Import layouts…** reads such a file and shows what it contains, so you can choose what to bring in:
 
 - **Saved pane layouts** and **Saved dashboard layouts** are added. A layout with the same name as an existing one replaces it.
-- **This device's current settings** overwrite the settings on the device you are using. It is unticked by default, so importing from a different device won't change your zoom or column widths unless you choose it.
+- **This device's current settings** overwrite the settings on the device you are using. It is unchecked by default, so importing from a different device won't change your zoom or column widths unless you choose it.
 
-<Shot narrow src="/img/backup-restore.webp" alt="The Backup and restore section after choosing a file, with tick boxes for saved pane layouts, saved dashboard layouts and this device's current settings." caption="Choosing what to import from a backup file." />
+<Shot narrow src="/img/backup-restore.webp" alt="The Backup and restore section after choosing a file, with checkboxes for saved pane layouts, saved dashboard layouts and this device's current settings." caption="Choosing what to import from a backup file." />
 
 The Dashboard reloads after an import so everything takes effect. Anything in the file that isn't valid is ignored and counted, and files from a newer Dashboard version are refused.
 
 ::: tip Moving layouts between devices
-Export on one device and import on the other. Leave **current settings** unticked if the two screens are different sizes.
+Export on one device and import on the other. Leave **current settings** unchecked if the two screens are different sizes.
 :::

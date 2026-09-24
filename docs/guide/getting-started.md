@@ -19,11 +19,13 @@ In the UGS Platform window, go to **Options → UGS → Sender Options** and tur
 - **Open dashboard in browser on startup**
 - Optionally, **Open without browser UI (Chrome/Edge app mode)** for a window without tabs or an address bar. If a compatible browser isn't found, UGS falls back to your default browser.
 
+<Shot src="/img/ugs-sender-options.webp" alt="The Sender Options page in UGS with Auto start pendant on startup checked, the pendant web port set to 8080, Open dashboard in browser on startup checked, and Open without browser UI (Chrome/Edge app mode) checked." caption="Options → UGS → Sender Options. The pendant web port is 8080 by default." />
+
 For a dedicated machine computer or touchscreen, that means one less step between launching UGS and reaching your control screen.
 
 ## Connect to your machine
 
-Use the connection controls at the top of the Dashboard to pick your port, baud rate and firmware, then connect. The wide layout puts machine position and jogging on the left, the working area in the centre, and macros and machine controls on the right. On narrow screens the Dashboard switches to tabs for Position, Program and Machine.
+Use the connection controls at the top of the Dashboard to pick your port, baud rate and firmware, then connect. The wide layout puts machine position and jogging on the left, the working area in the center, and macros and machine controls on the right. On narrow screens the Dashboard switches to tabs for Position, Program and Machine.
 
 ::: tip Not ready to connect a machine?
 The [live demo](https://zanymutt.github.io/Universal-G-Code-Sender/) runs the Dashboard against a simulated machine in your browser, so you can explore safely first.

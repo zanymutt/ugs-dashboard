@@ -4,7 +4,7 @@ The same Dashboard runs on a laptop, a tablet and a phone. It adapts to the widt
 
 ## Laptop and desktop
 
-On a wide screen the Dashboard shows three columns: position and jogging on the left, your panes in the centre, and macros, spindle, overrides and machine controls on the right.
+On a wide screen the Dashboard shows three columns: position and jogging on the left, your panes in the center, and macros, spindle, overrides and machine controls on the right.
 
 <Shot src="/img/dashboard-overview.webp" alt="The Dashboard on a 15.6 inch laptop screen." caption="A 15.6 inch, 1920 × 1080 screen." />
 

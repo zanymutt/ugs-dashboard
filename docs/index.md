@@ -27,7 +27,7 @@ features:
   - title: See the code and the cut together
     details: Keep the 3D toolpath next to the G-code editor, the macro editor or the probing tools, with a Run from here workflow.
   - title: Macros and probing
-    details: Edit macros with syntax highlighting, colours and icons. Probe Z, X/Y surfaces and centres with guided controls.
+    details: Uses your UGS macros and adds a button color, icon and order to each. Probe Z, X/Y surfaces and centers with guided controls.
   - title: Use it from any device
     details: Runs on top of UGS through its built-in web server. Open it on the UGS computer or from a tablet on your local network.
   - title: Add your own tools
@@ -37,7 +37,7 @@ features:
 <div class="vp-doc" style="max-width: 688px; margin: 3rem auto 0; padding: 0 24px;">
 
 ::: warning Experimental software that drives real machines
-UGS Dashboard is an early, community-built project. It can jog, run and stop a real CNC machine. Test new builds with the machine's power or tooling safe, keep an emergency stop within reach, and never rely on it as a safety system.
+UGS Dashboard is an early, community-built project, and so far only the Windows build has been tested. It can jog, run and stop a real CNC machine. Test new builds with the machine's power or tooling safe, keep an emergency stop within reach, and never rely on it as a safety system.
 :::
 
 </div>

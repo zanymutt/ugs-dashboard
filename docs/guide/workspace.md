@@ -1,10 +1,10 @@
 # Your workspace
 
-The Dashboard adapts to your screen. You can change the overall scale, the screen layout, the panes in the centre and the text sizes.
+The Dashboard adapts to your screen. You can change the overall scale, the screen layout, the panes in the center and the text sizes.
 
 ## Panes
 
-The centre of the Dashboard is split into panes, and each pane can show one of:
+The center of the Dashboard is split into panes, and each pane can show one of:
 
 - **Visualize** – the 3D toolpath viewer
 - **Edit** – the G-code editor
@@ -14,7 +14,7 @@ The centre of the Dashboard is split into panes, and each pane can show one of:
 
 Each pane has its own row of tabs to choose what it shows, and two buttons at its right end to split it top-and-bottom or side-by-side. Drag the dividers to resize.
 
-<Shot src="/img/panes-three.webp" alt="Three panes in the centre of the Dashboard: the toolpath viewer on the left, the console at the top right and the G-code editor at the bottom right." caption="Three panes: the toolpath on the left, with the console and the G-code editor stacked on the right." />
+<Shot src="/img/panes-three.webp" alt="Three panes in the center of the Dashboard: the toolpath viewer on the left, the console at the top right and the G-code editor at the bottom right." caption="Three panes: the toolpath on the left, with the console and the G-code editor stacked on the right." />
 
 Put a large editor next to the toolpath when you're working on the code, or give the toolpath most of the room when you're setting up a job.
 
