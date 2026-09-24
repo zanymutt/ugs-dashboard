@@ -31,6 +31,8 @@ These live in the fork's [`ugs-pendant/examples`](https://github.com/zanymutt/Un
 | [Nesting](https://github.com/zanymutt/Universal-G-Code-Sender/tree/master/ugs-pendant/examples/nesting) | Packs requested copies of several G-code parts onto a sheet using their outer shapes, then writes a new program. It never sends machine commands or starts a job. |
 | [SVG to G-code](https://github.com/zanymutt/Universal-G-Code-Sender/tree/master/ugs-pendant/examples/svg-to-gcode) | Previews and generates plotter, drag-knife and laser paths from SVG artwork. |
 
+<Shot src="/img/plugin-window.webp" alt="The SVG to G-code plugin open in a floating window over the Dashboard, with artwork settings, a preview area and a generated G-code panel." caption="The SVG to G-code plugin open in a floating window over the Dashboard." />
+
 ## Write your own
 
 If you know a little HTML and JavaScript, the [developer guide](./developer-guide) walks through a complete starter plugin and documents the whole API.

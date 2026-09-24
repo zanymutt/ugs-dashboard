@@ -27,6 +27,7 @@ export default defineConfig({
           { text: "Your workspace", link: "/guide/workspace" },
           { text: "Saved layouts & backup", link: "/guide/layouts" },
           { text: "Editing, macros & probing", link: "/guide/features" },
+          { text: "On any screen", link: "/guide/devices" },
         ],
       },
       {
