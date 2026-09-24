@@ -5,7 +5,7 @@ UGS Dashboard is built into this fork of the Universal G-Code Sender **Platform*
 ::: warning Experimental, and only Windows has been tested
 The `nightly` release is rebuilt automatically every time the fork's `master` branch changes, so it always holds the latest work. It is not a tested, stable release.
 
-**So far only the Windows build has been tested.** The Linux and macOS builds are produced automatically but have not been tested at all, so they may not work. Try them away from a machine that can cause harm, and keep an emergency stop within reach.
+**So far only the Windows build has been tested.** The Linux and macOS builds are produced automatically but have not been tested at all, so they may not work.
 :::
 
 ## Get the latest build

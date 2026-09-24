@@ -36,8 +36,8 @@ features:
 
 <div class="vp-doc" style="max-width: 688px; margin: 3rem auto 0; padding: 0 24px;">
 
-::: warning Experimental software that drives real machines
-UGS Dashboard is an early, community-built project, and so far only the Windows build has been tested. It can jog, run and stop a real CNC machine. Test new builds with the machine's power or tooling safe, keep an emergency stop within reach, and never rely on it as a safety system.
+::: warning Early release
+UGS Dashboard is an early, community-built project, and so far only the Windows build has been tested.
 :::
 
 </div>
